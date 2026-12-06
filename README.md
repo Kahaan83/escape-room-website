@@ -13,6 +13,12 @@ game-master timer** on the title screen.
 **No frameworks. No build step required. No asset files at all** — every room, icon,
 and sound is generated at runtime.
 
+<p align="center">
+  <img src="docs/screenshots/title.jpg" alt="Title screen of The Addams Mansion" width="49%" />
+  <img src="docs/screenshots/room1.jpg" alt="Room 1, The Portrait Gallery, with the 45-minute clock running" width="49%" />
+</p>
+<p align="center"><em>Title screen · Room 1, The Portrait Gallery</em></p>
+
 ---
 
 ## Playing it
